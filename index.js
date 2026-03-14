@@ -13,7 +13,7 @@ const startGame = async(chatId) => {
     chats[chatId] = randomNumber;
     await bot.sendMessage(chatId, 'Отгадывай!', gameOptions);
 }
-
+// вв
 const start = () => {
 
 bot.setMyCommands([
