@@ -26,10 +26,10 @@ module.exports = {
 
 
  againOptions : {
-    reply_markup : JSON.stringify({
+    reply_markup : {
         inline_keyboard: [
            [{text: 'Попробовать снова', callback_data: '/again'}],
         ]
-    })
+    }
 }
 }
